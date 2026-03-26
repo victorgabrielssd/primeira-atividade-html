@@ -1,0 +1,27 @@
+:root {
+    --cor-primaria: #00c3ff;
+    --cor-texto: #ffffff;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--cor-primaria);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+    padding: 20px;
+} 
+
+
+a {
+    transition: all 0.7s;
+}
+
+a:hover{
+    background-color: white;
+}
